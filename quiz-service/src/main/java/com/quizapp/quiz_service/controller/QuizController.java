@@ -33,7 +33,7 @@ public class QuizController {
         return quizService.createQuiz(quizDto);
     }
 
-    @PostMapping("getQuestions/{id}")
+    @GetMapping("getQuestions/{id}")
     public ResponseEntity<List<QuestionWrapper>> getQuizQuestions(@PathVariable Integer id){
         return quizService.getQuizQuestions(id);
     }

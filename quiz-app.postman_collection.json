@@ -1,0 +1,298 @@
+{
+	"info": {
+		"_postman_id": "faa85d54-6228-4afd-814c-7e8532edad04",
+		"name": "quiz-app",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "41774554"
+	},
+	"item": [
+		{
+			"name": "Add Questions",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "[\n  {\n    \"questionTitle\": \"What does JVM stand for?\",\n    \"option1\": \"Java Virtual Machine\",\n    \"option2\": \"Java Variable Method\",\n    \"option3\": \"Java Visual Model\",\n    \"option4\": \"Joint Virtual Machine\",\n    \"correctAnswer\": \"Java Virtual Machine\",\n    \"difficulty\": \"EASY\",\n    \"category\": \"JAVA\"\n  },\n  {\n    \"questionTitle\": \"Which keyword is used to prevent inheritance in Java?\",\n    \"option1\": \"static\",\n    \"option2\": \"final\",\n    \"option3\": \"private\",\n    \"option4\": \"sealed\",\n    \"correctAnswer\": \"final\",\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"JAVA\"\n  },\n  {\n    \"questionTitle\": \"Which Java collection is thread-safe by default?\",\n    \"option1\": \"ArrayList\",\n    \"option2\": \"HashMap\",\n    \"option3\": \"Vector\",\n    \"option4\": \"HashSet\",\n    \"correctAnswer\": \"Vector\",\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"JAVA\"\n  },\n  {\n    \"questionTitle\": \"What is the main purpose of garbage collection?\",\n    \"option1\": \"Optimize CPU usage\",\n    \"option2\": \"Free unused memory\",\n    \"option3\": \"Manage threads\",\n    \"option4\": \"Handle exceptions\",\n    \"correctAnswer\": \"Free unused memory\",\n    \"difficulty\": \"EASY\",\n    \"category\": \"JAVA\"\n  },\n  {\n    \"questionTitle\": \"Which interface provides capability to store objects as key-value pairs?\",\n    \"option1\": \"List\",\n    \"option2\": \"Set\",\n    \"option3\": \"Map\",\n    \"option4\": \"Queue\",\n    \"correctAnswer\": \"Map\",\n    \"difficulty\": \"EASY\",\n    \"category\": \"JAVA\"\n  },\n  {\n    \"questionTitle\": \"What happens if equals() is overridden but hashCode() is not?\",\n    \"option1\": \"Compilation error\",\n    \"option2\": \"Runtime exception\",\n    \"option3\": \"Unexpected behavior in hash-based collections\",\n    \"option4\": \"Program will not run\",\n    \"correctAnswer\": \"Unexpected behavior in hash-based collections\",\n    \"difficulty\": \"HARD\",\n    \"category\": \"JAVA\"\n  },\n\n  {\n    \"questionTitle\": \"Which HTTP method is used to partially update a resource?\",\n    \"option1\": \"PUT\",\n    \"option2\": \"POST\",\n    \"option3\": \"PATCH\",\n    \"option4\": \"GET\",\n    \"correctAnswer\": \"PATCH\",\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"WEB\"\n  },\n  {\n    \"questionTitle\": \"Which HTTP status code means Unauthorized?\",\n    \"option1\": \"400\",\n    \"option2\": \"401\",\n    \"option3\": \"403\",\n    \"option4\": \"404\",\n    \"correctAnswer\": \"401\",\n    \"difficulty\": \"EASY\",\n    \"category\": \"WEB\"\n  },\n  {\n    \"questionTitle\": \"Which HTTP status code means Forbidden?\",\n    \"option1\": \"401\",\n    \"option2\": \"402\",\n    \"option3\": \"403\",\n    \"option4\": \"500\",\n    \"correctAnswer\": \"403\",\n    \"difficulty\": \"EASY\",\n    \"category\": \"WEB\"\n  },\n  {\n    \"questionTitle\": \"Which content type is commonly used for REST APIs?\",\n    \"option1\": \"text/html\",\n    \"option2\": \"application/xml\",\n    \"option3\": \"application/json\",\n    \"option4\": \"multipart/form-data\",\n    \"correctAnswer\": \"application/json\",\n    \"difficulty\": \"EASY\",\n    \"category\": \"WEB\"\n  },\n  {\n    \"questionTitle\": \"What does REST stand for?\",\n    \"option1\": \"Remote Execution State Transfer\",\n    \"option2\": \"Representational State Transfer\",\n    \"option3\": \"Reliable Event State Transfer\",\n    \"option4\": \"Resource Execution Syntax Tree\",\n    \"correctAnswer\": \"Representational State Transfer\",\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"WEB\"\n  },\n  {\n    \"questionTitle\": \"Which HTTP header controls caching behavior?\",\n    \"option1\": \"Content-Type\",\n    \"option2\": \"Authorization\",\n    \"option3\": \"Cache-Control\",\n    \"option4\": \"Accept\",\n    \"correctAnswer\": \"Cache-Control\",\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"WEB\"\n  },\n\n  {\n    \"questionTitle\": \"Which SQL command is used to add new rows?\",\n    \"option1\": \"ADD\",\n    \"option2\": \"INSERT\",\n    \"option3\": \"UPDATE\",\n    \"option4\": \"CREATE\",\n    \"correctAnswer\": \"INSERT\",\n    \"difficulty\": \"EASY\",\n    \"category\": \"DATABASE\"\n  },\n  {\n    \"questionTitle\": \"Which constraint ensures column values are unique?\",\n    \"option1\": \"PRIMARY KEY\",\n    \"option2\": \"FOREIGN KEY\",\n    \"option3\": \"UNIQUE\",\n    \"option4\": \"CHECK\",\n    \"correctAnswer\": \"UNIQUE\",\n    \"difficulty\": \"EASY\",\n    \"category\": \"DATABASE\"\n  },\n  {\n    \"questionTitle\": \"Which SQL keyword is used to sort results?\",\n    \"option1\": \"GROUP BY\",\n    \"option2\": \"ORDER BY\",\n    \"option3\": \"SORT\",\n    \"option4\": \"FILTER\",\n    \"correctAnswer\": \"ORDER BY\",\n    \"difficulty\": \"EASY\",\n    \"category\": \"DATABASE\"\n  },\n  {\n    \"questionTitle\": \"What does ACID stand for in databases?\",\n    \"option1\": \"Atomicity, Consistency, Isolation, Durability\",\n    \"option2\": \"Accuracy, Consistency, Integrity, Durability\",\n    \"option3\": \"Atomicity, Concurrency, Integrity, Durability\",\n    \"option4\": \"Availability, Consistency, Isolation, Durability\",\n    \"correctAnswer\": \"Atomicity, Consistency, Isolation, Durability\",\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"DATABASE\"\n  },\n  {\n    \"questionTitle\": \"Which isolation level prevents dirty reads?\",\n    \"option1\": \"READ UNCOMMITTED\",\n    \"option2\": \"READ COMMITTED\",\n    \"option3\": \"REPEATABLE READ\",\n    \"option4\": \"SERIALIZABLE\",\n    \"correctAnswer\": \"READ COMMITTED\",\n    \"difficulty\": \"HARD\",\n    \"category\": \"DATABASE\"\n  },\n  {\n    \"questionTitle\": \"Which index is best for equality searches?\",\n    \"option1\": \"B-Tree\",\n    \"option2\": \"Hash\",\n    \"option3\": \"GIN\",\n    \"option4\": \"BRIN\",\n    \"correctAnswer\": \"Hash\",\n    \"difficulty\": \"HARD\",\n    \"category\": \"DATABASE\"\n  },\n\n  {\n    \"questionTitle\": \"What does DNS stand for?\",\n    \"option1\": \"Dynamic Network Service\",\n    \"option2\": \"Domain Name System\",\n    \"option3\": \"Distributed Name Server\",\n    \"option4\": \"Data Network System\",\n    \"correctAnswer\": \"Domain Name System\",\n    \"difficulty\": \"EASY\",\n    \"category\": \"NETWORKING\"\n  },\n  {\n    \"questionTitle\": \"Which protocol is used for secure web communication?\",\n    \"option1\": \"HTTP\",\n    \"option2\": \"FTP\",\n    \"option3\": \"HTTPS\",\n    \"option4\": \"SMTP\",\n    \"correctAnswer\": \"HTTPS\",\n    \"difficulty\": \"EASY\",\n    \"category\": \"NETWORKING\"\n  },\n  {\n    \"questionTitle\": \"Which device operates at OSI Layer 3?\",\n    \"option1\": \"Switch\",\n    \"option2\": \"Router\",\n    \"option3\": \"Hub\",\n    \"option4\": \"Repeater\",\n    \"correctAnswer\": \"Router\",\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"NETWORKING\"\n  },\n  {\n    \"questionTitle\": \"What is the default port for HTTPS?\",\n    \"option1\": \"21\",\n    \"option2\": \"80\",\n    \"option3\": \"443\",\n    \"option4\": \"8080\",\n    \"correctAnswer\": \"443\",\n    \"difficulty\": \"EASY\",\n    \"category\": \"NETWORKING\"\n  },\n  {\n    \"questionTitle\": \"Which protocol is used to send emails?\",\n    \"option1\": \"POP3\",\n    \"option2\": \"IMAP\",\n    \"option3\": \"SMTP\",\n    \"option4\": \"SNMP\",\n    \"correctAnswer\": \"SMTP\",\n    \"difficulty\": \"EASY\",\n    \"category\": \"NETWORKING\"\n  },\n  {\n    \"questionTitle\": \"Which layer of OSI handles encryption?\",\n    \"option1\": \"Application\",\n    \"option2\": \"Presentation\",\n    \"option3\": \"Transport\",\n    \"option4\": \"Session\",\n    \"correctAnswer\": \"Presentation\",\n    \"difficulty\": \"HARD\",\n    \"category\": \"NETWORKING\"\n  }\n]\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/question/addQuestions",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"question",
+						"addQuestions"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get all questions",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/question/allQuestions",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"question",
+						"allQuestions"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get questions by category",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/question/category/JAVA",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"question",
+						"category",
+						"JAVA"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get questions for quiz",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/question/getQuestionsForQuiz?category=JAVA&numberOfQuestions=4",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"question",
+						"getQuestionsForQuiz"
+					],
+					"query": [
+						{
+							"key": "category",
+							"value": "JAVA"
+						},
+						{
+							"key": "numberOfQuestions",
+							"value": "4"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get questions from ids",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "[\n    2,\n    4,\n    3,\n    1\n]",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/question/getQuestionsFromIds",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"question",
+						"getQuestionsFromIds"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get quiz score",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "[\n    {\n        \"id\": 2,\n        \"response\": \"final\"\n    },\n    {\n        \"id\": 4,\n        \"response\": \"Free unused memory\"\n    },\n    {\n        \"id\": 3,\n        \"response\": \"Vector\"\n    },\n    {\n        \"id\": 1,\n        \"response\": \"Java Virtual Machine\"\n    }\n]",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/question/getScore",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"question",
+						"getScore"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create Quiz",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"category\": \"JAVA\",\n    \"title\": \"Testing Java for Beginners\",\n    \"numberOfQuestions\": 5\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8090/quiz/create",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8090",
+					"path": [
+						"quiz",
+						"create"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Quiz By id",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8090/quiz/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8090",
+					"path": [
+						"quiz",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Questions for Quiz id",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8090/quiz/getQuestions/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8090",
+					"path": [
+						"quiz",
+						"getQuestions",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Submit answers for Quiz id",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "[\n    {\n        \"id\": 4,\n        \"response\": \"Free unused memory\"\n    },\n    {\n        \"id\": 2,\n        \"response\":\"final\"\n    },\n    {\n        \"id\": 3,\n        \"response\": \"HashSet\"\n    },\n    {\n        \"id\": 6,\n        \"response\": \"Unexpected behavior in hash-based collections\"\n    }\n]",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8090/quiz/submitAnswers/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8090",
+					"path": [
+						"quiz",
+						"submitAnswers",
+						"1"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

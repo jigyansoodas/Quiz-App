@@ -1,11 +1,10 @@
 package com.quizapp.quiz_service.service;
 
-import com.netflix.discovery.converters.Auto;
 import com.quizapp.quiz_service.model.QuestionWrapper;
 import com.quizapp.quiz_service.model.Quiz;
 import com.quizapp.quiz_service.model.QuizDto;
 import com.quizapp.quiz_service.model.QuizResponse;
-import com.quizapp.quiz_service.question_connection.IQuestionConnection;
+import com.quizapp.quiz_service.connection.IQuestionConnection;
 import com.quizapp.quiz_service.repository.QuizRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
@@ -25,7 +24,7 @@ public class QuizService {
     IQuestionConnection questionConnection;
 
     public ResponseEntity<Quiz> findQuizById(int quizId) {
-        return new ResponseEntity<>(quizRepository.findById(quizId), HttpStatusCode.valueOf(200));
+        return new ResponseEntity<>(quizRepository.findById(quizId).get(), HttpStatusCode.valueOf(200));
     }
 
     public ResponseEntity<String> createQuiz(QuizDto quizDto) {
@@ -40,7 +39,7 @@ public class QuizService {
     }
 
     public ResponseEntity<List<QuestionWrapper>> getQuizQuestions(Integer id) {
-        Quiz quiz = quizRepository.findById(id);
+        Quiz quiz = quizRepository.findById(id).get();
         List<Integer> questionIds = quiz.getQuestionIds();
         return questionConnection.getQuestionsFromId(questionIds);
     }

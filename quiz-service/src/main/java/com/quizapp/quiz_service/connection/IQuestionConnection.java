@@ -1,4 +1,4 @@
-package com.quizapp.quiz_service.question_connection;
+package com.quizapp.quiz_service.connection;
 
 import com.quizapp.quiz_service.model.QuestionWrapper;
 import com.quizapp.quiz_service.model.QuizResponse;
@@ -14,10 +14,10 @@ import java.util.List;
 @FeignClient("QUESTION-SERVICE")
 public interface IQuestionConnection {
 
-    @GetMapping("question/generate")
-    public ResponseEntity<List<Integer>> getQuestionsForQuiz(@RequestParam String categoryName, @RequestParam Integer numQuestions);
+    @GetMapping("question/getQuestionsForQuiz")
+    public ResponseEntity<List<Integer>> getQuestionsForQuiz(@RequestParam String category, @RequestParam Integer numberOfQuestions);
 
-    @PostMapping("question/getQuestions")
+    @PostMapping("question/getQuestionsFromIds")
     public ResponseEntity<List<QuestionWrapper>> getQuestionsFromId(@RequestBody List<Integer> questionIds);
 
     @PostMapping("question/getScore")

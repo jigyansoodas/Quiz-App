@@ -40,13 +40,18 @@ public class QuestionController {
         return questionService.addQuestion(question);
     }
 
+    @PostMapping("addQuestions")
+    public ResponseEntity<String> addQuestions(@RequestBody List<Question> questions){
+        return questionService.addQuestions(questions);
+    }
+
     @GetMapping("getQuestionsForQuiz")
     public ResponseEntity<List<Integer>> getQuestionsForQuiz(@RequestParam String category, @RequestParam Integer numberOfQuestions){
         return questionService.getQuestionsForQuiz(category, numberOfQuestions);
     }
 
     @PostMapping("getQuestionsFromIds")
-    public ResponseEntity<List<QuestionWrapper>> getQuestionsFromIds(@RequestParam List<Integer> ids){
+    public ResponseEntity<List<QuestionWrapper>> getQuestionsFromIds(@RequestBody List<Integer> ids){
         return questionService.getQuestionsFromIds(ids);
     }
 
