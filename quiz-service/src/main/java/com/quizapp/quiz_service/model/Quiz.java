@@ -5,19 +5,17 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
-import lombok.Data;
-import org.hibernate.bytecode.enhance.spi.EnhancementInfo;
-
 import java.util.List;
+import lombok.Data;
 
 @Data
 @Entity
 public class Quiz {
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Integer id;
-    private String title;
+  @Id
+  @GeneratedValue(strategy = GenerationType.IDENTITY)
+  private Integer id;
 
-    @ElementCollection
-    private List<Integer> questionIds;
+  private String title;
+
+  @ElementCollection private List<Integer> questionIds;
 }
