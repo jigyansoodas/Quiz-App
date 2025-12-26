@@ -25,6 +25,7 @@ public class APIFilter implements Filter {
     log.info(
         "Question Service API Filter found request coming on port {}",
         servletRequest.getServerPort());
+    filterChain.doFilter(servletRequest, servletResponse);
   }
 
   @Override

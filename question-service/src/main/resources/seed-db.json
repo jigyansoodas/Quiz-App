@@ -1,0 +1,308 @@
+[
+  {
+    "questionTitle": "What does JVM stand for?",
+    "option1": "Java Virtual Machine",
+    "option2": "Java Variable Method",
+    "option3": "Java Visual Model",
+    "option4": "Joint Virtual Machine",
+    "correctOption": 1,
+    "difficulty": "EASY",
+    "category": "JAVA"
+  },
+  {
+    "questionTitle": "Which keyword is used to inherit a class in Java?",
+    "option1": "implements",
+    "option2": "extends",
+    "option3": "inherits",
+    "option4": "super",
+    "correctOption": 2,
+    "difficulty": "EASY",
+    "category": "JAVA"
+  },
+  {
+    "questionTitle": "Which collection does not allow duplicate elements?",
+    "option1": "List",
+    "option2": "Set",
+    "option3": "Map",
+    "option4": "Queue",
+    "correctOption": 2,
+    "difficulty": "EASY",
+    "category": "JAVA"
+  },
+  {
+    "questionTitle": "Which exception is thrown when dividing by zero?",
+    "option1": "NullPointerException",
+    "option2": "ArithmeticException",
+    "option3": "NumberFormatException",
+    "option4": "IOException",
+    "correctOption": 2,
+    "difficulty": "EASY",
+    "category": "JAVA"
+  },
+  {
+    "questionTitle": "What is the default value of an int variable in Java?",
+    "option1": "0",
+    "option2": "null",
+    "option3": "undefined",
+    "option4": "1",
+    "correctOption": 1,
+    "difficulty": "EASY",
+    "category": "JAVA"
+  },
+
+  {
+    "questionTitle": "Which data structure uses FIFO principle?",
+    "option1": "Stack",
+    "option2": "Queue",
+    "option3": "Tree",
+    "option4": "Graph",
+    "correctOption": 2,
+    "difficulty": "EASY",
+    "category": "DSA"
+  },
+  {
+    "questionTitle": "What is the time complexity of binary search?",
+    "option1": "O(n)",
+    "option2": "O(log n)",
+    "option3": "O(n log n)",
+    "option4": "O(1)",
+    "correctOption": 2,
+    "difficulty": "EASY",
+    "category": "DSA"
+  },
+  {
+    "questionTitle": "Which data structure is used for BFS traversal?",
+    "option1": "Stack",
+    "option2": "Queue",
+    "option3": "Heap",
+    "option4": "Set",
+    "correctOption": 2,
+    "difficulty": "MEDIUM",
+    "category": "DSA"
+  },
+  {
+    "questionTitle": "Which sorting algorithm is stable?",
+    "option1": "Quick Sort",
+    "option2": "Merge Sort",
+    "option3": "Heap Sort",
+    "option4": "Selection Sort",
+    "correctOption": 2,
+    "difficulty": "MEDIUM",
+    "category": "DSA"
+  },
+  {
+    "questionTitle": "What is the worst-case time complexity of Quick Sort?",
+    "option1": "O(n)",
+    "option2": "O(log n)",
+    "option3": "O(n log n)",
+    "option4": "O(n²)",
+    "correctOption": 4,
+    "difficulty": "MEDIUM",
+    "category": "DSA"
+  },
+
+  {
+    "questionTitle": "Which OS concept prevents deadlock?",
+    "option1": "Paging",
+    "option2": "Scheduling",
+    "option3": "Banker’s Algorithm",
+    "option4": "Thrashing",
+    "correctOption": 3,
+    "difficulty": "MEDIUM",
+    "category": "OS"
+  },
+  {
+    "questionTitle": "Which scheduling algorithm may cause starvation?",
+    "option1": "FCFS",
+    "option2": "Round Robin",
+    "option3": "Priority Scheduling",
+    "option4": "SJF",
+    "correctOption": 3,
+    "difficulty": "MEDIUM",
+    "category": "OS"
+  },
+  {
+    "questionTitle": "What is a process?",
+    "option1": "A program in execution",
+    "option2": "A compiled program",
+    "option3": "An OS kernel",
+    "option4": "A system call",
+    "correctOption": 1,
+    "difficulty": "EASY",
+    "category": "OS"
+  },
+  {
+    "questionTitle": "Which memory is fastest?",
+    "option1": "RAM",
+    "option2": "Cache",
+    "option3": "Hard Disk",
+    "option4": "SSD",
+    "correctOption": 2,
+    "difficulty": "EASY",
+    "category": "OS"
+  },
+
+  {
+    "questionTitle": "Which SQL command is used to remove a table?",
+    "option1": "DELETE",
+    "option2": "DROP",
+    "option3": "REMOVE",
+    "option4": "TRUNCATE",
+    "correctOption": 2,
+    "difficulty": "EASY",
+    "category": "DBMS"
+  },
+  {
+    "questionTitle": "Which normal form removes transitive dependency?",
+    "option1": "1NF",
+    "option2": "2NF",
+    "option3": "3NF",
+    "option4": "BCNF",
+    "correctOption": 3,
+    "difficulty": "MEDIUM",
+    "category": "DBMS"
+  },
+  {
+    "questionTitle": "Which index improves read performance?",
+    "option1": "Primary Index",
+    "option2": "Secondary Index",
+    "option3": "Clustered Index",
+    "option4": "All of the above",
+    "correctOption": 4,
+    "difficulty": "MEDIUM",
+    "category": "DBMS"
+  },
+  {
+    "questionTitle": "Which isolation level prevents dirty reads?",
+    "option1": "READ UNCOMMITTED",
+    "option2": "READ COMMITTED",
+    "option3": "REPEATABLE READ",
+    "option4": "SERIALIZABLE",
+    "correctOption": 2,
+    "difficulty": "MEDIUM",
+    "category": "DBMS"
+  },
+
+  {
+    "questionTitle": "Which protocol is used for secure communication?",
+    "option1": "HTTP",
+    "option2": "FTP",
+    "option3": "HTTPS",
+    "option4": "SMTP",
+    "correctOption": 3,
+    "difficulty": "EASY",
+    "category": "NETWORKS"
+  },
+  {
+    "questionTitle": "Which layer does TCP belong to?",
+    "option1": "Application",
+    "option2": "Transport",
+    "option3": "Network",
+    "option4": "Data Link",
+    "correctOption": 2,
+    "difficulty": "EASY",
+    "category": "NETWORKS"
+  },
+  {
+    "questionTitle": "What does DNS do?",
+    "option1": "Encrypts data",
+    "option2": "Resolves domain names",
+    "option3": "Routes packets",
+    "option4": "Stores cookies",
+    "correctOption": 2,
+    "difficulty": "EASY",
+    "category": "NETWORKS"
+  },
+  {
+    "questionTitle": "Which protocol is connection-oriented?",
+    "option1": "UDP",
+    "option2": "IP",
+    "option3": "TCP",
+    "option4": "ICMP",
+    "correctOption": 3,
+    "difficulty": "EASY",
+    "category": "NETWORKS"
+  },
+
+  {
+    "questionTitle": "Which annotation starts a Spring Boot application?",
+    "option1": "@EnableSpring",
+    "option2": "@SpringApplication",
+    "option3": "@SpringBootApplication",
+    "option4": "@BootApplication",
+    "correctOption": 3,
+    "difficulty": "EASY",
+    "category": "SPRING"
+  },
+  {
+    "questionTitle": "Which Spring component handles HTTP requests?",
+    "option1": "Repository",
+    "option2": "Controller",
+    "option3": "Service",
+    "option4": "Component",
+    "correctOption": 2,
+    "difficulty": "EASY",
+    "category": "SPRING"
+  },
+  {
+    "questionTitle": "What does @Autowired do?",
+    "option1": "Creates a bean",
+    "option2": "Injects dependency",
+    "option3": "Starts server",
+    "option4": "Handles exception",
+    "correctOption": 2,
+    "difficulty": "EASY",
+    "category": "SPRING"
+  },
+  {
+    "questionTitle": "Which scope creates one bean per request?",
+    "option1": "singleton",
+    "option2": "prototype",
+    "option3": "request",
+    "option4": "session",
+    "correctOption": 3,
+    "difficulty": "MEDIUM",
+    "category": "SPRING"
+  },
+
+  {
+    "questionTitle": "What is a microservice?",
+    "option1": "A small monolith",
+    "option2": "Independently deployable service",
+    "option3": "A database",
+    "option4": "A frontend app",
+    "correctOption": 2,
+    "difficulty": "EASY",
+    "category": "MICROSERVICES"
+  },
+  {
+    "questionTitle": "Which component handles service discovery?",
+    "option1": "Gateway",
+    "option2": "Load Balancer",
+    "option3": "Eureka",
+    "option4": "Config Server",
+    "correctOption": 3,
+    "difficulty": "EASY",
+    "category": "MICROSERVICES"
+  },
+  {
+    "questionTitle": "Which pattern handles failures gracefully?",
+    "option1": "Singleton",
+    "option2": "Circuit Breaker",
+    "option3": "Factory",
+    "option4": "Adapter",
+    "correctOption": 2,
+    "difficulty": "MEDIUM",
+    "category": "MICROSERVICES"
+  },
+  {
+    "questionTitle": "Which tool is commonly used for API Gateway?",
+    "option1": "Kafka",
+    "option2": "Redis",
+    "option3": "Spring Cloud Gateway",
+    "option4": "MySQL",
+    "correctOption": 3,
+    "difficulty": "EASY",
+    "category": "MICROSERVICES"
+  }
+]

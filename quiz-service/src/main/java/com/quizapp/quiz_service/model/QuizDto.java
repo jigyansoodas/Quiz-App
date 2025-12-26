@@ -7,4 +7,5 @@ public class QuizDto {
   String category;
   String title;
   Integer numberOfQuestions;
+  String difficulty;
 }

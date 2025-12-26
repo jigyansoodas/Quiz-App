@@ -24,6 +24,7 @@ public class APIFilter implements Filter {
       throws IOException, ServletException {
     log.info(
         "Quiz Service API Filter found request coming on port {}", servletRequest.getServerPort());
+    filterChain.doFilter(servletRequest, servletResponse);
   }
 
   @Override

@@ -10,6 +10,7 @@
 	</parent>
 	<groupId>com.quizapp</groupId>
 	<artifactId>service-registry</artifactId>
+	<packaging>jar</packaging>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>service-registry</name>
 	<description>Demo project for Spring Boot</description>

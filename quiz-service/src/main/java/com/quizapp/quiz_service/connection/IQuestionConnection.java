@@ -15,7 +15,9 @@ public interface IQuestionConnection {
 
   @GetMapping("question/getQuestionsForQuiz")
   public ResponseEntity<List<Integer>> getQuestionsForQuiz(
-      @RequestParam String category, @RequestParam Integer numberOfQuestions);
+      @RequestParam String category,
+      @RequestParam String difficulty,
+      @RequestParam Integer numberOfQuestions);
 
   @PostMapping("question/getQuestionsFromIds")
   public ResponseEntity<List<QuestionWrapper>> getQuestionsFromId(
