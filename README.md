@@ -6,7 +6,7 @@
 * Create service registry - Eureka, Open Feign
 * Create API Gateway - AuthN, AuthZ, Rate Limiting
 * Implement Load Balancing
-* Write stored procedures to quickly populate DBs
+* Add seed files for Databases
 * Write Dockerfiles
 * Deployment in Kubernetes - AWS/locally
 * Try adding health checks for all services
