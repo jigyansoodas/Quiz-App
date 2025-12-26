@@ -1,6 +1,6 @@
 {
 	"info": {
-		"_postman_id": "faa85d54-6228-4afd-814c-7e8532edad04",
+		"_postman_id": "c72e42c3-bdf3-4a6b-86d8-5089c0381f66",
 		"name": "quiz-app",
 		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
 		"_exporter_id": "41774554"
@@ -16,7 +16,7 @@
 				"header": [],
 				"body": {
 					"mode": "raw",
-					"raw": "[\n  {\n    \"questionTitle\": \"What does JVM stand for?\",\n    \"option1\": \"Java Virtual Machine\",\n    \"option2\": \"Java Variable Method\",\n    \"option3\": \"Java Visual Model\",\n    \"option4\": \"Joint Virtual Machine\",\n    \"correctAnswer\": \"Java Virtual Machine\",\n    \"difficulty\": \"EASY\",\n    \"category\": \"JAVA\"\n  },\n  {\n    \"questionTitle\": \"Which keyword is used to prevent inheritance in Java?\",\n    \"option1\": \"static\",\n    \"option2\": \"final\",\n    \"option3\": \"private\",\n    \"option4\": \"sealed\",\n    \"correctAnswer\": \"final\",\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"JAVA\"\n  },\n  {\n    \"questionTitle\": \"Which Java collection is thread-safe by default?\",\n    \"option1\": \"ArrayList\",\n    \"option2\": \"HashMap\",\n    \"option3\": \"Vector\",\n    \"option4\": \"HashSet\",\n    \"correctAnswer\": \"Vector\",\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"JAVA\"\n  },\n  {\n    \"questionTitle\": \"What is the main purpose of garbage collection?\",\n    \"option1\": \"Optimize CPU usage\",\n    \"option2\": \"Free unused memory\",\n    \"option3\": \"Manage threads\",\n    \"option4\": \"Handle exceptions\",\n    \"correctAnswer\": \"Free unused memory\",\n    \"difficulty\": \"EASY\",\n    \"category\": \"JAVA\"\n  },\n  {\n    \"questionTitle\": \"Which interface provides capability to store objects as key-value pairs?\",\n    \"option1\": \"List\",\n    \"option2\": \"Set\",\n    \"option3\": \"Map\",\n    \"option4\": \"Queue\",\n    \"correctAnswer\": \"Map\",\n    \"difficulty\": \"EASY\",\n    \"category\": \"JAVA\"\n  },\n  {\n    \"questionTitle\": \"What happens if equals() is overridden but hashCode() is not?\",\n    \"option1\": \"Compilation error\",\n    \"option2\": \"Runtime exception\",\n    \"option3\": \"Unexpected behavior in hash-based collections\",\n    \"option4\": \"Program will not run\",\n    \"correctAnswer\": \"Unexpected behavior in hash-based collections\",\n    \"difficulty\": \"HARD\",\n    \"category\": \"JAVA\"\n  },\n\n  {\n    \"questionTitle\": \"Which HTTP method is used to partially update a resource?\",\n    \"option1\": \"PUT\",\n    \"option2\": \"POST\",\n    \"option3\": \"PATCH\",\n    \"option4\": \"GET\",\n    \"correctAnswer\": \"PATCH\",\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"WEB\"\n  },\n  {\n    \"questionTitle\": \"Which HTTP status code means Unauthorized?\",\n    \"option1\": \"400\",\n    \"option2\": \"401\",\n    \"option3\": \"403\",\n    \"option4\": \"404\",\n    \"correctAnswer\": \"401\",\n    \"difficulty\": \"EASY\",\n    \"category\": \"WEB\"\n  },\n  {\n    \"questionTitle\": \"Which HTTP status code means Forbidden?\",\n    \"option1\": \"401\",\n    \"option2\": \"402\",\n    \"option3\": \"403\",\n    \"option4\": \"500\",\n    \"correctAnswer\": \"403\",\n    \"difficulty\": \"EASY\",\n    \"category\": \"WEB\"\n  },\n  {\n    \"questionTitle\": \"Which content type is commonly used for REST APIs?\",\n    \"option1\": \"text/html\",\n    \"option2\": \"application/xml\",\n    \"option3\": \"application/json\",\n    \"option4\": \"multipart/form-data\",\n    \"correctAnswer\": \"application/json\",\n    \"difficulty\": \"EASY\",\n    \"category\": \"WEB\"\n  },\n  {\n    \"questionTitle\": \"What does REST stand for?\",\n    \"option1\": \"Remote Execution State Transfer\",\n    \"option2\": \"Representational State Transfer\",\n    \"option3\": \"Reliable Event State Transfer\",\n    \"option4\": \"Resource Execution Syntax Tree\",\n    \"correctAnswer\": \"Representational State Transfer\",\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"WEB\"\n  },\n  {\n    \"questionTitle\": \"Which HTTP header controls caching behavior?\",\n    \"option1\": \"Content-Type\",\n    \"option2\": \"Authorization\",\n    \"option3\": \"Cache-Control\",\n    \"option4\": \"Accept\",\n    \"correctAnswer\": \"Cache-Control\",\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"WEB\"\n  },\n\n  {\n    \"questionTitle\": \"Which SQL command is used to add new rows?\",\n    \"option1\": \"ADD\",\n    \"option2\": \"INSERT\",\n    \"option3\": \"UPDATE\",\n    \"option4\": \"CREATE\",\n    \"correctAnswer\": \"INSERT\",\n    \"difficulty\": \"EASY\",\n    \"category\": \"DATABASE\"\n  },\n  {\n    \"questionTitle\": \"Which constraint ensures column values are unique?\",\n    \"option1\": \"PRIMARY KEY\",\n    \"option2\": \"FOREIGN KEY\",\n    \"option3\": \"UNIQUE\",\n    \"option4\": \"CHECK\",\n    \"correctAnswer\": \"UNIQUE\",\n    \"difficulty\": \"EASY\",\n    \"category\": \"DATABASE\"\n  },\n  {\n    \"questionTitle\": \"Which SQL keyword is used to sort results?\",\n    \"option1\": \"GROUP BY\",\n    \"option2\": \"ORDER BY\",\n    \"option3\": \"SORT\",\n    \"option4\": \"FILTER\",\n    \"correctAnswer\": \"ORDER BY\",\n    \"difficulty\": \"EASY\",\n    \"category\": \"DATABASE\"\n  },\n  {\n    \"questionTitle\": \"What does ACID stand for in databases?\",\n    \"option1\": \"Atomicity, Consistency, Isolation, Durability\",\n    \"option2\": \"Accuracy, Consistency, Integrity, Durability\",\n    \"option3\": \"Atomicity, Concurrency, Integrity, Durability\",\n    \"option4\": \"Availability, Consistency, Isolation, Durability\",\n    \"correctAnswer\": \"Atomicity, Consistency, Isolation, Durability\",\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"DATABASE\"\n  },\n  {\n    \"questionTitle\": \"Which isolation level prevents dirty reads?\",\n    \"option1\": \"READ UNCOMMITTED\",\n    \"option2\": \"READ COMMITTED\",\n    \"option3\": \"REPEATABLE READ\",\n    \"option4\": \"SERIALIZABLE\",\n    \"correctAnswer\": \"READ COMMITTED\",\n    \"difficulty\": \"HARD\",\n    \"category\": \"DATABASE\"\n  },\n  {\n    \"questionTitle\": \"Which index is best for equality searches?\",\n    \"option1\": \"B-Tree\",\n    \"option2\": \"Hash\",\n    \"option3\": \"GIN\",\n    \"option4\": \"BRIN\",\n    \"correctAnswer\": \"Hash\",\n    \"difficulty\": \"HARD\",\n    \"category\": \"DATABASE\"\n  },\n\n  {\n    \"questionTitle\": \"What does DNS stand for?\",\n    \"option1\": \"Dynamic Network Service\",\n    \"option2\": \"Domain Name System\",\n    \"option3\": \"Distributed Name Server\",\n    \"option4\": \"Data Network System\",\n    \"correctAnswer\": \"Domain Name System\",\n    \"difficulty\": \"EASY\",\n    \"category\": \"NETWORKING\"\n  },\n  {\n    \"questionTitle\": \"Which protocol is used for secure web communication?\",\n    \"option1\": \"HTTP\",\n    \"option2\": \"FTP\",\n    \"option3\": \"HTTPS\",\n    \"option4\": \"SMTP\",\n    \"correctAnswer\": \"HTTPS\",\n    \"difficulty\": \"EASY\",\n    \"category\": \"NETWORKING\"\n  },\n  {\n    \"questionTitle\": \"Which device operates at OSI Layer 3?\",\n    \"option1\": \"Switch\",\n    \"option2\": \"Router\",\n    \"option3\": \"Hub\",\n    \"option4\": \"Repeater\",\n    \"correctAnswer\": \"Router\",\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"NETWORKING\"\n  },\n  {\n    \"questionTitle\": \"What is the default port for HTTPS?\",\n    \"option1\": \"21\",\n    \"option2\": \"80\",\n    \"option3\": \"443\",\n    \"option4\": \"8080\",\n    \"correctAnswer\": \"443\",\n    \"difficulty\": \"EASY\",\n    \"category\": \"NETWORKING\"\n  },\n  {\n    \"questionTitle\": \"Which protocol is used to send emails?\",\n    \"option1\": \"POP3\",\n    \"option2\": \"IMAP\",\n    \"option3\": \"SMTP\",\n    \"option4\": \"SNMP\",\n    \"correctAnswer\": \"SMTP\",\n    \"difficulty\": \"EASY\",\n    \"category\": \"NETWORKING\"\n  },\n  {\n    \"questionTitle\": \"Which layer of OSI handles encryption?\",\n    \"option1\": \"Application\",\n    \"option2\": \"Presentation\",\n    \"option3\": \"Transport\",\n    \"option4\": \"Session\",\n    \"correctAnswer\": \"Presentation\",\n    \"difficulty\": \"HARD\",\n    \"category\": \"NETWORKING\"\n  }\n]\n",
+					"raw": "[\n  {\n    \"questionTitle\": \"What does JVM stand for?\",\n    \"option1\": \"Java Virtual Machine\",\n    \"option2\": \"Java Variable Method\",\n    \"option3\": \"Java Visual Model\",\n    \"option4\": \"Joint Virtual Machine\",\n    \"correctOption\": 1,\n    \"difficulty\": \"EASY\",\n    \"category\": \"JAVA\"\n  },\n  {\n    \"questionTitle\": \"Which keyword is used to inherit a class in Java?\",\n    \"option1\": \"implements\",\n    \"option2\": \"extends\",\n    \"option3\": \"inherits\",\n    \"option4\": \"super\",\n    \"correctOption\": 2,\n    \"difficulty\": \"EASY\",\n    \"category\": \"JAVA\"\n  },\n  {\n    \"questionTitle\": \"Which collection does not allow duplicate elements?\",\n    \"option1\": \"List\",\n    \"option2\": \"Set\",\n    \"option3\": \"Map\",\n    \"option4\": \"Queue\",\n    \"correctOption\": 2,\n    \"difficulty\": \"EASY\",\n    \"category\": \"JAVA\"\n  },\n  {\n    \"questionTitle\": \"Which exception is thrown when dividing by zero?\",\n    \"option1\": \"NullPointerException\",\n    \"option2\": \"ArithmeticException\",\n    \"option3\": \"NumberFormatException\",\n    \"option4\": \"IOException\",\n    \"correctOption\": 2,\n    \"difficulty\": \"EASY\",\n    \"category\": \"JAVA\"\n  },\n  {\n    \"questionTitle\": \"What is the default value of an int variable in Java?\",\n    \"option1\": \"0\",\n    \"option2\": \"null\",\n    \"option3\": \"undefined\",\n    \"option4\": \"1\",\n    \"correctOption\": 1,\n    \"difficulty\": \"EASY\",\n    \"category\": \"JAVA\"\n  },\n\n  {\n    \"questionTitle\": \"Which data structure uses FIFO principle?\",\n    \"option1\": \"Stack\",\n    \"option2\": \"Queue\",\n    \"option3\": \"Tree\",\n    \"option4\": \"Graph\",\n    \"correctOption\": 2,\n    \"difficulty\": \"EASY\",\n    \"category\": \"DSA\"\n  },\n  {\n    \"questionTitle\": \"What is the time complexity of binary search?\",\n    \"option1\": \"O(n)\",\n    \"option2\": \"O(log n)\",\n    \"option3\": \"O(n log n)\",\n    \"option4\": \"O(1)\",\n    \"correctOption\": 2,\n    \"difficulty\": \"EASY\",\n    \"category\": \"DSA\"\n  },\n  {\n    \"questionTitle\": \"Which data structure is used for BFS traversal?\",\n    \"option1\": \"Stack\",\n    \"option2\": \"Queue\",\n    \"option3\": \"Heap\",\n    \"option4\": \"Set\",\n    \"correctOption\": 2,\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"DSA\"\n  },\n  {\n    \"questionTitle\": \"Which sorting algorithm is stable?\",\n    \"option1\": \"Quick Sort\",\n    \"option2\": \"Merge Sort\",\n    \"option3\": \"Heap Sort\",\n    \"option4\": \"Selection Sort\",\n    \"correctOption\": 2,\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"DSA\"\n  },\n  {\n    \"questionTitle\": \"What is the worst-case time complexity of Quick Sort?\",\n    \"option1\": \"O(n)\",\n    \"option2\": \"O(log n)\",\n    \"option3\": \"O(n log n)\",\n    \"option4\": \"O(n²)\",\n    \"correctOption\": 4,\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"DSA\"\n  },\n\n  {\n    \"questionTitle\": \"Which OS concept prevents deadlock?\",\n    \"option1\": \"Paging\",\n    \"option2\": \"Scheduling\",\n    \"option3\": \"Banker’s Algorithm\",\n    \"option4\": \"Thrashing\",\n    \"correctOption\": 3,\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"OS\"\n  },\n  {\n    \"questionTitle\": \"Which scheduling algorithm may cause starvation?\",\n    \"option1\": \"FCFS\",\n    \"option2\": \"Round Robin\",\n    \"option3\": \"Priority Scheduling\",\n    \"option4\": \"SJF\",\n    \"correctOption\": 3,\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"OS\"\n  },\n  {\n    \"questionTitle\": \"What is a process?\",\n    \"option1\": \"A program in execution\",\n    \"option2\": \"A compiled program\",\n    \"option3\": \"An OS kernel\",\n    \"option4\": \"A system call\",\n    \"correctOption\": 1,\n    \"difficulty\": \"EASY\",\n    \"category\": \"OS\"\n  },\n  {\n    \"questionTitle\": \"Which memory is fastest?\",\n    \"option1\": \"RAM\",\n    \"option2\": \"Cache\",\n    \"option3\": \"Hard Disk\",\n    \"option4\": \"SSD\",\n    \"correctOption\": 2,\n    \"difficulty\": \"EASY\",\n    \"category\": \"OS\"\n  },\n\n  {\n    \"questionTitle\": \"Which SQL command is used to remove a table?\",\n    \"option1\": \"DELETE\",\n    \"option2\": \"DROP\",\n    \"option3\": \"REMOVE\",\n    \"option4\": \"TRUNCATE\",\n    \"correctOption\": 2,\n    \"difficulty\": \"EASY\",\n    \"category\": \"DBMS\"\n  },\n  {\n    \"questionTitle\": \"Which normal form removes transitive dependency?\",\n    \"option1\": \"1NF\",\n    \"option2\": \"2NF\",\n    \"option3\": \"3NF\",\n    \"option4\": \"BCNF\",\n    \"correctOption\": 3,\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"DBMS\"\n  },\n  {\n    \"questionTitle\": \"Which index improves read performance?\",\n    \"option1\": \"Primary Index\",\n    \"option2\": \"Secondary Index\",\n    \"option3\": \"Clustered Index\",\n    \"option4\": \"All of the above\",\n    \"correctOption\": 4,\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"DBMS\"\n  },\n  {\n    \"questionTitle\": \"Which isolation level prevents dirty reads?\",\n    \"option1\": \"READ UNCOMMITTED\",\n    \"option2\": \"READ COMMITTED\",\n    \"option3\": \"REPEATABLE READ\",\n    \"option4\": \"SERIALIZABLE\",\n    \"correctOption\": 2,\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"DBMS\"\n  },\n\n  {\n    \"questionTitle\": \"Which protocol is used for secure communication?\",\n    \"option1\": \"HTTP\",\n    \"option2\": \"FTP\",\n    \"option3\": \"HTTPS\",\n    \"option4\": \"SMTP\",\n    \"correctOption\": 3,\n    \"difficulty\": \"EASY\",\n    \"category\": \"NETWORKS\"\n  },\n  {\n    \"questionTitle\": \"Which layer does TCP belong to?\",\n    \"option1\": \"Application\",\n    \"option2\": \"Transport\",\n    \"option3\": \"Network\",\n    \"option4\": \"Data Link\",\n    \"correctOption\": 2,\n    \"difficulty\": \"EASY\",\n    \"category\": \"NETWORKS\"\n  },\n  {\n    \"questionTitle\": \"What does DNS do?\",\n    \"option1\": \"Encrypts data\",\n    \"option2\": \"Resolves domain names\",\n    \"option3\": \"Routes packets\",\n    \"option4\": \"Stores cookies\",\n    \"correctOption\": 2,\n    \"difficulty\": \"EASY\",\n    \"category\": \"NETWORKS\"\n  },\n  {\n    \"questionTitle\": \"Which protocol is connection-oriented?\",\n    \"option1\": \"UDP\",\n    \"option2\": \"IP\",\n    \"option3\": \"TCP\",\n    \"option4\": \"ICMP\",\n    \"correctOption\": 3,\n    \"difficulty\": \"EASY\",\n    \"category\": \"NETWORKS\"\n  },\n\n  {\n    \"questionTitle\": \"Which annotation starts a Spring Boot application?\",\n    \"option1\": \"@EnableSpring\",\n    \"option2\": \"@SpringApplication\",\n    \"option3\": \"@SpringBootApplication\",\n    \"option4\": \"@BootApplication\",\n    \"correctOption\": 3,\n    \"difficulty\": \"EASY\",\n    \"category\": \"SPRING\"\n  },\n  {\n    \"questionTitle\": \"Which Spring component handles HTTP requests?\",\n    \"option1\": \"Repository\",\n    \"option2\": \"Controller\",\n    \"option3\": \"Service\",\n    \"option4\": \"Component\",\n    \"correctOption\": 2,\n    \"difficulty\": \"EASY\",\n    \"category\": \"SPRING\"\n  },\n  {\n    \"questionTitle\": \"What does @Autowired do?\",\n    \"option1\": \"Creates a bean\",\n    \"option2\": \"Injects dependency\",\n    \"option3\": \"Starts server\",\n    \"option4\": \"Handles exception\",\n    \"correctOption\": 2,\n    \"difficulty\": \"EASY\",\n    \"category\": \"SPRING\"\n  },\n  {\n    \"questionTitle\": \"Which scope creates one bean per request?\",\n    \"option1\": \"singleton\",\n    \"option2\": \"prototype\",\n    \"option3\": \"request\",\n    \"option4\": \"session\",\n    \"correctOption\": 3,\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"SPRING\"\n  },\n\n  {\n    \"questionTitle\": \"What is a microservice?\",\n    \"option1\": \"A small monolith\",\n    \"option2\": \"Independently deployable service\",\n    \"option3\": \"A database\",\n    \"option4\": \"A frontend app\",\n    \"correctOption\": 2,\n    \"difficulty\": \"EASY\",\n    \"category\": \"MICROSERVICES\"\n  },\n  {\n    \"questionTitle\": \"Which component handles service discovery?\",\n    \"option1\": \"Gateway\",\n    \"option2\": \"Load Balancer\",\n    \"option3\": \"Eureka\",\n    \"option4\": \"Config Server\",\n    \"correctOption\": 3,\n    \"difficulty\": \"EASY\",\n    \"category\": \"MICROSERVICES\"\n  },\n  {\n    \"questionTitle\": \"Which pattern handles failures gracefully?\",\n    \"option1\": \"Singleton\",\n    \"option2\": \"Circuit Breaker\",\n    \"option3\": \"Factory\",\n    \"option4\": \"Adapter\",\n    \"correctOption\": 2,\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"MICROSERVICES\"\n  },\n  {\n    \"questionTitle\": \"Which tool is commonly used for API Gateway?\",\n    \"option1\": \"Kafka\",\n    \"option2\": \"Redis\",\n    \"option3\": \"Spring Cloud Gateway\",\n    \"option4\": \"MySQL\",\n    \"correctOption\": 3,\n    \"difficulty\": \"EASY\",\n    \"category\": \"MICROSERVICES\"\n  }\n]\n",
 					"options": {
 						"raw": {
 							"language": "json"
@@ -24,13 +24,14 @@
 					}
 				},
 				"url": {
-					"raw": "http://localhost:8080/question/addQuestions",
+					"raw": "http://localhost:8765/question-service/question/addQuestions",
 					"protocol": "http",
 					"host": [
 						"localhost"
 					],
-					"port": "8080",
+					"port": "8765",
 					"path": [
+						"question-service",
 						"question",
 						"addQuestions"
 					]
@@ -47,13 +48,14 @@
 				"method": "GET",
 				"header": [],
 				"url": {
-					"raw": "http://localhost:8080/question/allQuestions",
+					"raw": "http://localhost:8765/question-service/question/allQuestions",
 					"protocol": "http",
 					"host": [
 						"localhost"
 					],
-					"port": "8080",
+					"port": "8765",
 					"path": [
+						"question-service",
 						"question",
 						"allQuestions"
 					]
@@ -70,16 +72,17 @@
 				"method": "GET",
 				"header": [],
 				"url": {
-					"raw": "http://localhost:8080/question/category/JAVA",
+					"raw": "http://localhost:8765/question-service/question/category/microservices",
 					"protocol": "http",
 					"host": [
 						"localhost"
 					],
-					"port": "8080",
+					"port": "8765",
 					"path": [
+						"question-service",
 						"question",
 						"category",
-						"JAVA"
+						"microservices"
 					]
 				}
 			},
@@ -94,20 +97,21 @@
 				"method": "GET",
 				"header": [],
 				"url": {
-					"raw": "http://localhost:8080/question/getQuestionsForQuiz?category=JAVA&numberOfQuestions=4",
+					"raw": "http://localhost:8765/question-service/question/getQuestionsForQuiz?category=java&numberOfQuestions=4",
 					"protocol": "http",
 					"host": [
 						"localhost"
 					],
-					"port": "8080",
+					"port": "8765",
 					"path": [
+						"question-service",
 						"question",
 						"getQuestionsForQuiz"
 					],
 					"query": [
 						{
 							"key": "category",
-							"value": "JAVA"
+							"value": "java"
 						},
 						{
 							"key": "numberOfQuestions",
@@ -136,13 +140,14 @@
 					}
 				},
 				"url": {
-					"raw": "http://localhost:8080/question/getQuestionsFromIds",
+					"raw": "http://localhost:8765/question-service/question/getQuestionsFromIds",
 					"protocol": "http",
 					"host": [
 						"localhost"
 					],
-					"port": "8080",
+					"port": "8765",
 					"path": [
+						"question-service",
 						"question",
 						"getQuestionsFromIds"
 					]
@@ -168,13 +173,14 @@
 					}
 				},
 				"url": {
-					"raw": "http://localhost:8080/question/getScore",
+					"raw": "http://localhost:8765/question-service/question/getScore",
 					"protocol": "http",
 					"host": [
 						"localhost"
 					],
-					"port": "8080",
+					"port": "8765",
 					"path": [
+						"question-service",
 						"question",
 						"getScore"
 					]
@@ -192,7 +198,7 @@
 				"header": [],
 				"body": {
 					"mode": "raw",
-					"raw": "{\n    \"category\": \"JAVA\",\n    \"title\": \"Testing Java for Beginners\",\n    \"numberOfQuestions\": 5\n}",
+					"raw": "{\n    \"category\": \"microservices\",\n    \"title\": \"Microservices Bootcamp\",\n    \"numberOfQuestions\": 4,\n    \"difficulty\": \"Medium\"\n}",
 					"options": {
 						"raw": {
 							"language": "json"
@@ -200,13 +206,14 @@
 					}
 				},
 				"url": {
-					"raw": "http://localhost:8090/quiz/create",
+					"raw": "http://localhost:8765/quiz-service/quiz/create",
 					"protocol": "http",
 					"host": [
 						"localhost"
 					],
-					"port": "8090",
+					"port": "8765",
 					"path": [
+						"quiz-service",
 						"quiz",
 						"create"
 					]
@@ -223,15 +230,16 @@
 				"method": "GET",
 				"header": [],
 				"url": {
-					"raw": "http://localhost:8090/quiz/1",
+					"raw": "http://localhost:8765/quiz-service/quiz/6",
 					"protocol": "http",
 					"host": [
 						"localhost"
 					],
-					"port": "8090",
+					"port": "8765",
 					"path": [
+						"quiz-service",
 						"quiz",
-						"1"
+						"6"
 					]
 				}
 			},
@@ -246,16 +254,17 @@
 				"method": "GET",
 				"header": [],
 				"url": {
-					"raw": "http://localhost:8090/quiz/getQuestions/1",
+					"raw": "http://localhost:8765/quiz-service/quiz/getQuestions/6",
 					"protocol": "http",
 					"host": [
 						"localhost"
 					],
-					"port": "8090",
+					"port": "8765",
 					"path": [
+						"quiz-service",
 						"quiz",
 						"getQuestions",
-						"1"
+						"6"
 					]
 				}
 			},
@@ -271,7 +280,7 @@
 				"header": [],
 				"body": {
 					"mode": "raw",
-					"raw": "[\n    {\n        \"id\": 4,\n        \"response\": \"Free unused memory\"\n    },\n    {\n        \"id\": 2,\n        \"response\":\"final\"\n    },\n    {\n        \"id\": 3,\n        \"response\": \"HashSet\"\n    },\n    {\n        \"id\": 6,\n        \"response\": \"Unexpected behavior in hash-based collections\"\n    }\n]",
+					"raw": "[\n    {\n        \"id\": 53,\n        \"chosenOption\": 2\n    }\n]",
 					"options": {
 						"raw": {
 							"language": "json"
@@ -279,16 +288,17 @@
 					}
 				},
 				"url": {
-					"raw": "http://localhost:8090/quiz/submitAnswers/1",
+					"raw": "http://localhost:8765/quiz-service/quiz/submitAnswers/6",
 					"protocol": "http",
 					"host": [
 						"localhost"
 					],
-					"port": "8090",
+					"port": "8765",
 					"path": [
+						"quiz-service",
 						"quiz",
 						"submitAnswers",
-						"1"
+						"6"
 					]
 				}
 			},
