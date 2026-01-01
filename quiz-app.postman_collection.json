@@ -13,10 +13,16 @@
 					"type": "noauth"
 				},
 				"method": "POST",
-				"header": [],
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer {{token}}",
+						"type": "text"
+					}
+				],
 				"body": {
 					"mode": "raw",
-					"raw": "[\n  {\n    \"questionTitle\": \"What does JVM stand for?\",\n    \"option1\": \"Java Virtual Machine\",\n    \"option2\": \"Java Variable Method\",\n    \"option3\": \"Java Visual Model\",\n    \"option4\": \"Joint Virtual Machine\",\n    \"correctOption\": 1,\n    \"difficulty\": \"EASY\",\n    \"category\": \"JAVA\"\n  },\n  {\n    \"questionTitle\": \"Which keyword is used to inherit a class in Java?\",\n    \"option1\": \"implements\",\n    \"option2\": \"extends\",\n    \"option3\": \"inherits\",\n    \"option4\": \"super\",\n    \"correctOption\": 2,\n    \"difficulty\": \"EASY\",\n    \"category\": \"JAVA\"\n  },\n  {\n    \"questionTitle\": \"Which collection does not allow duplicate elements?\",\n    \"option1\": \"List\",\n    \"option2\": \"Set\",\n    \"option3\": \"Map\",\n    \"option4\": \"Queue\",\n    \"correctOption\": 2,\n    \"difficulty\": \"EASY\",\n    \"category\": \"JAVA\"\n  },\n  {\n    \"questionTitle\": \"Which exception is thrown when dividing by zero?\",\n    \"option1\": \"NullPointerException\",\n    \"option2\": \"ArithmeticException\",\n    \"option3\": \"NumberFormatException\",\n    \"option4\": \"IOException\",\n    \"correctOption\": 2,\n    \"difficulty\": \"EASY\",\n    \"category\": \"JAVA\"\n  },\n  {\n    \"questionTitle\": \"What is the default value of an int variable in Java?\",\n    \"option1\": \"0\",\n    \"option2\": \"null\",\n    \"option3\": \"undefined\",\n    \"option4\": \"1\",\n    \"correctOption\": 1,\n    \"difficulty\": \"EASY\",\n    \"category\": \"JAVA\"\n  },\n\n  {\n    \"questionTitle\": \"Which data structure uses FIFO principle?\",\n    \"option1\": \"Stack\",\n    \"option2\": \"Queue\",\n    \"option3\": \"Tree\",\n    \"option4\": \"Graph\",\n    \"correctOption\": 2,\n    \"difficulty\": \"EASY\",\n    \"category\": \"DSA\"\n  },\n  {\n    \"questionTitle\": \"What is the time complexity of binary search?\",\n    \"option1\": \"O(n)\",\n    \"option2\": \"O(log n)\",\n    \"option3\": \"O(n log n)\",\n    \"option4\": \"O(1)\",\n    \"correctOption\": 2,\n    \"difficulty\": \"EASY\",\n    \"category\": \"DSA\"\n  },\n  {\n    \"questionTitle\": \"Which data structure is used for BFS traversal?\",\n    \"option1\": \"Stack\",\n    \"option2\": \"Queue\",\n    \"option3\": \"Heap\",\n    \"option4\": \"Set\",\n    \"correctOption\": 2,\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"DSA\"\n  },\n  {\n    \"questionTitle\": \"Which sorting algorithm is stable?\",\n    \"option1\": \"Quick Sort\",\n    \"option2\": \"Merge Sort\",\n    \"option3\": \"Heap Sort\",\n    \"option4\": \"Selection Sort\",\n    \"correctOption\": 2,\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"DSA\"\n  },\n  {\n    \"questionTitle\": \"What is the worst-case time complexity of Quick Sort?\",\n    \"option1\": \"O(n)\",\n    \"option2\": \"O(log n)\",\n    \"option3\": \"O(n log n)\",\n    \"option4\": \"O(n²)\",\n    \"correctOption\": 4,\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"DSA\"\n  },\n\n  {\n    \"questionTitle\": \"Which OS concept prevents deadlock?\",\n    \"option1\": \"Paging\",\n    \"option2\": \"Scheduling\",\n    \"option3\": \"Banker’s Algorithm\",\n    \"option4\": \"Thrashing\",\n    \"correctOption\": 3,\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"OS\"\n  },\n  {\n    \"questionTitle\": \"Which scheduling algorithm may cause starvation?\",\n    \"option1\": \"FCFS\",\n    \"option2\": \"Round Robin\",\n    \"option3\": \"Priority Scheduling\",\n    \"option4\": \"SJF\",\n    \"correctOption\": 3,\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"OS\"\n  },\n  {\n    \"questionTitle\": \"What is a process?\",\n    \"option1\": \"A program in execution\",\n    \"option2\": \"A compiled program\",\n    \"option3\": \"An OS kernel\",\n    \"option4\": \"A system call\",\n    \"correctOption\": 1,\n    \"difficulty\": \"EASY\",\n    \"category\": \"OS\"\n  },\n  {\n    \"questionTitle\": \"Which memory is fastest?\",\n    \"option1\": \"RAM\",\n    \"option2\": \"Cache\",\n    \"option3\": \"Hard Disk\",\n    \"option4\": \"SSD\",\n    \"correctOption\": 2,\n    \"difficulty\": \"EASY\",\n    \"category\": \"OS\"\n  },\n\n  {\n    \"questionTitle\": \"Which SQL command is used to remove a table?\",\n    \"option1\": \"DELETE\",\n    \"option2\": \"DROP\",\n    \"option3\": \"REMOVE\",\n    \"option4\": \"TRUNCATE\",\n    \"correctOption\": 2,\n    \"difficulty\": \"EASY\",\n    \"category\": \"DBMS\"\n  },\n  {\n    \"questionTitle\": \"Which normal form removes transitive dependency?\",\n    \"option1\": \"1NF\",\n    \"option2\": \"2NF\",\n    \"option3\": \"3NF\",\n    \"option4\": \"BCNF\",\n    \"correctOption\": 3,\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"DBMS\"\n  },\n  {\n    \"questionTitle\": \"Which index improves read performance?\",\n    \"option1\": \"Primary Index\",\n    \"option2\": \"Secondary Index\",\n    \"option3\": \"Clustered Index\",\n    \"option4\": \"All of the above\",\n    \"correctOption\": 4,\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"DBMS\"\n  },\n  {\n    \"questionTitle\": \"Which isolation level prevents dirty reads?\",\n    \"option1\": \"READ UNCOMMITTED\",\n    \"option2\": \"READ COMMITTED\",\n    \"option3\": \"REPEATABLE READ\",\n    \"option4\": \"SERIALIZABLE\",\n    \"correctOption\": 2,\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"DBMS\"\n  },\n\n  {\n    \"questionTitle\": \"Which protocol is used for secure communication?\",\n    \"option1\": \"HTTP\",\n    \"option2\": \"FTP\",\n    \"option3\": \"HTTPS\",\n    \"option4\": \"SMTP\",\n    \"correctOption\": 3,\n    \"difficulty\": \"EASY\",\n    \"category\": \"NETWORKS\"\n  },\n  {\n    \"questionTitle\": \"Which layer does TCP belong to?\",\n    \"option1\": \"Application\",\n    \"option2\": \"Transport\",\n    \"option3\": \"Network\",\n    \"option4\": \"Data Link\",\n    \"correctOption\": 2,\n    \"difficulty\": \"EASY\",\n    \"category\": \"NETWORKS\"\n  },\n  {\n    \"questionTitle\": \"What does DNS do?\",\n    \"option1\": \"Encrypts data\",\n    \"option2\": \"Resolves domain names\",\n    \"option3\": \"Routes packets\",\n    \"option4\": \"Stores cookies\",\n    \"correctOption\": 2,\n    \"difficulty\": \"EASY\",\n    \"category\": \"NETWORKS\"\n  },\n  {\n    \"questionTitle\": \"Which protocol is connection-oriented?\",\n    \"option1\": \"UDP\",\n    \"option2\": \"IP\",\n    \"option3\": \"TCP\",\n    \"option4\": \"ICMP\",\n    \"correctOption\": 3,\n    \"difficulty\": \"EASY\",\n    \"category\": \"NETWORKS\"\n  },\n\n  {\n    \"questionTitle\": \"Which annotation starts a Spring Boot application?\",\n    \"option1\": \"@EnableSpring\",\n    \"option2\": \"@SpringApplication\",\n    \"option3\": \"@SpringBootApplication\",\n    \"option4\": \"@BootApplication\",\n    \"correctOption\": 3,\n    \"difficulty\": \"EASY\",\n    \"category\": \"SPRING\"\n  },\n  {\n    \"questionTitle\": \"Which Spring component handles HTTP requests?\",\n    \"option1\": \"Repository\",\n    \"option2\": \"Controller\",\n    \"option3\": \"Service\",\n    \"option4\": \"Component\",\n    \"correctOption\": 2,\n    \"difficulty\": \"EASY\",\n    \"category\": \"SPRING\"\n  },\n  {\n    \"questionTitle\": \"What does @Autowired do?\",\n    \"option1\": \"Creates a bean\",\n    \"option2\": \"Injects dependency\",\n    \"option3\": \"Starts server\",\n    \"option4\": \"Handles exception\",\n    \"correctOption\": 2,\n    \"difficulty\": \"EASY\",\n    \"category\": \"SPRING\"\n  },\n  {\n    \"questionTitle\": \"Which scope creates one bean per request?\",\n    \"option1\": \"singleton\",\n    \"option2\": \"prototype\",\n    \"option3\": \"request\",\n    \"option4\": \"session\",\n    \"correctOption\": 3,\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"SPRING\"\n  },\n\n  {\n    \"questionTitle\": \"What is a microservice?\",\n    \"option1\": \"A small monolith\",\n    \"option2\": \"Independently deployable service\",\n    \"option3\": \"A database\",\n    \"option4\": \"A frontend app\",\n    \"correctOption\": 2,\n    \"difficulty\": \"EASY\",\n    \"category\": \"MICROSERVICES\"\n  },\n  {\n    \"questionTitle\": \"Which component handles service discovery?\",\n    \"option1\": \"Gateway\",\n    \"option2\": \"Load Balancer\",\n    \"option3\": \"Eureka\",\n    \"option4\": \"Config Server\",\n    \"correctOption\": 3,\n    \"difficulty\": \"EASY\",\n    \"category\": \"MICROSERVICES\"\n  },\n  {\n    \"questionTitle\": \"Which pattern handles failures gracefully?\",\n    \"option1\": \"Singleton\",\n    \"option2\": \"Circuit Breaker\",\n    \"option3\": \"Factory\",\n    \"option4\": \"Adapter\",\n    \"correctOption\": 2,\n    \"difficulty\": \"MEDIUM\",\n    \"category\": \"MICROSERVICES\"\n  },\n  {\n    \"questionTitle\": \"Which tool is commonly used for API Gateway?\",\n    \"option1\": \"Kafka\",\n    \"option2\": \"Redis\",\n    \"option3\": \"Spring Cloud Gateway\",\n    \"option4\": \"MySQL\",\n    \"correctOption\": 3,\n    \"difficulty\": \"EASY\",\n    \"category\": \"MICROSERVICES\"\n  }\n]\n",
+					"raw": "[\n    {\n        \"questionTitle\": \"Which form of Spring cloud gateway scales better\",\n        \"option1\": \"WebFlux\",\n        \"option2\": \"WebMvc\",\n        \"option3\": \"Normal\",\n        \"option4\": \"Dynamic\",\n        \"correctOption\": 1,\n        \"difficulty\": \"MEDIUM\",\n        \"category\": \"MICROSERVICES\"\n    }\n]",
 					"options": {
 						"raw": {
 							"language": "json"
@@ -43,10 +49,23 @@
 			"name": "Get all questions",
 			"request": {
 				"auth": {
-					"type": "noauth"
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInJvbGVzIjoicGFzc3dvcmQiLCJpYXQiOjE3NjcyODk5ODYsImV4cCI6MTc2NzI5MzU4Nn0.v1k-9SFtjnwqShwMYGjGNoCm5de_GVTO6ZRGd-_XYjw",
+							"type": "string"
+						}
+					]
 				},
 				"method": "GET",
-				"header": [],
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer {{token}}",
+						"type": "text"
+					}
+				],
 				"url": {
 					"raw": "http://localhost:8765/question-service/question/allQuestions",
 					"protocol": "http",
@@ -70,7 +89,13 @@
 					"type": "noauth"
 				},
 				"method": "GET",
-				"header": [],
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer {{token}}",
+						"type": "text"
+					}
+				],
 				"url": {
 					"raw": "http://localhost:8765/question-service/question/category/microservices",
 					"protocol": "http",
@@ -89,15 +114,52 @@
 			"response": []
 		},
 		{
+			"name": "Get questions by difficulty",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer {{token}}",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:8765/question-service/question/difficulty/easy",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8765",
+					"path": [
+						"question-service",
+						"question",
+						"difficulty",
+						"easy"
+					]
+				}
+			},
+			"response": []
+		},
+		{
 			"name": "Get questions for quiz",
 			"request": {
 				"auth": {
 					"type": "noauth"
 				},
 				"method": "GET",
-				"header": [],
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer {{token}}",
+						"type": "text"
+					}
+				],
 				"url": {
-					"raw": "http://localhost:8765/question-service/question/getQuestionsForQuiz?category=java&numberOfQuestions=4",
+					"raw": "http://localhost:8765/question-service/question/getQuestionsForQuiz?category=java&numberOfQuestions=4&difficulty=easy",
 					"protocol": "http",
 					"host": [
 						"localhost"
@@ -116,6 +178,10 @@
 						{
 							"key": "numberOfQuestions",
 							"value": "4"
+						},
+						{
+							"key": "difficulty",
+							"value": "easy"
 						}
 					]
 				}
@@ -129,10 +195,16 @@
 					"type": "noauth"
 				},
 				"method": "POST",
-				"header": [],
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer {{token}}",
+						"type": "text"
+					}
+				],
 				"body": {
 					"mode": "raw",
-					"raw": "[\n    2,\n    4,\n    3,\n    1\n]",
+					"raw": "[\n    25,\n    26,\n    27,\n    28\n]",
 					"options": {
 						"raw": {
 							"language": "json"
@@ -162,10 +234,16 @@
 					"type": "noauth"
 				},
 				"method": "POST",
-				"header": [],
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer {{token}}",
+						"type": "text"
+					}
+				],
 				"body": {
 					"mode": "raw",
-					"raw": "[\n    {\n        \"id\": 2,\n        \"response\": \"final\"\n    },\n    {\n        \"id\": 4,\n        \"response\": \"Free unused memory\"\n    },\n    {\n        \"id\": 3,\n        \"response\": \"Vector\"\n    },\n    {\n        \"id\": 1,\n        \"response\": \"Java Virtual Machine\"\n    }\n]",
+					"raw": "[\n    {\n        \"id\": 25,\n        \"response\": \"final\"\n    },\n    {\n        \"id\": 26,\n        \"response\": \"Free unused memory\"\n    },\n    {\n        \"id\": 27,\n        \"response\": \"Vector\"\n    },\n    {\n        \"id\": 28,\n        \"response\": \"Java Virtual Machine\"\n    }\n]",
 					"options": {
 						"raw": {
 							"language": "json"
@@ -195,10 +273,16 @@
 					"type": "noauth"
 				},
 				"method": "POST",
-				"header": [],
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer {{token}}",
+						"type": "text"
+					}
+				],
 				"body": {
 					"mode": "raw",
-					"raw": "{\n    \"category\": \"microservices\",\n    \"title\": \"Microservices Bootcamp\",\n    \"numberOfQuestions\": 4,\n    \"difficulty\": \"Medium\"\n}",
+					"raw": "{\n    \"category\": \"microservices\",\n    \"title\": \"Microservices Bootcamp - Part 2\",\n    \"numberOfQuestions\": 5,\n    \"difficulty\": \"Easy\"\n}",
 					"options": {
 						"raw": {
 							"language": "json"
@@ -228,9 +312,15 @@
 					"type": "noauth"
 				},
 				"method": "GET",
-				"header": [],
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer {{token}}",
+						"type": "text"
+					}
+				],
 				"url": {
-					"raw": "http://localhost:8765/quiz-service/quiz/6",
+					"raw": "http://localhost:8765/quiz-service/quiz/7",
 					"protocol": "http",
 					"host": [
 						"localhost"
@@ -239,7 +329,7 @@
 					"path": [
 						"quiz-service",
 						"quiz",
-						"6"
+						"7"
 					]
 				}
 			},
@@ -252,9 +342,15 @@
 					"type": "noauth"
 				},
 				"method": "GET",
-				"header": [],
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer {{token}}",
+						"type": "text"
+					}
+				],
 				"url": {
-					"raw": "http://localhost:8765/quiz-service/quiz/getQuestions/6",
+					"raw": "http://localhost:8765/quiz-service/quiz/getQuestions/7",
 					"protocol": "http",
 					"host": [
 						"localhost"
@@ -264,7 +360,7 @@
 						"quiz-service",
 						"quiz",
 						"getQuestions",
-						"6"
+						"7"
 					]
 				}
 			},
@@ -277,10 +373,16 @@
 					"type": "noauth"
 				},
 				"method": "POST",
-				"header": [],
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer {{token}}",
+						"type": "text"
+					}
+				],
 				"body": {
 					"mode": "raw",
-					"raw": "[\n    {\n        \"id\": 53,\n        \"chosenOption\": 2\n    }\n]",
+					"raw": "[\n    {\n        \"id\": 51,\n        \"chosenOption\": 2\n    }\n]",
 					"options": {
 						"raw": {
 							"language": "json"
@@ -288,7 +390,7 @@
 					}
 				},
 				"url": {
-					"raw": "http://localhost:8765/quiz-service/quiz/submitAnswers/6",
+					"raw": "http://localhost:8765/quiz-service/quiz/submitAnswers/7",
 					"protocol": "http",
 					"host": [
 						"localhost"
@@ -298,11 +400,72 @@
 						"quiz-service",
 						"quiz",
 						"submitAnswers",
-						"6"
+						"7"
 					]
 				}
 			},
 			"response": []
+		},
+		{
+			"name": "Login",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"const response = pm.response.json();",
+							"",
+							"if (response && response.token) {",
+							"    // Set token as collection variable",
+							"    pm.collectionVariables.set(\"token\", response.token);",
+							"",
+							"    console.log(\"JWT token stored in collection variable\");",
+							"} else {",
+							"    console.error(\"Token not found in response:\", response);",
+							"}",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {},
+						"requests": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"username\": \"admin\",\n    \"password\": \"password\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8765/access/generateToken",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8765",
+					"path": [
+						"access",
+						"generateToken"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"variable": [
+		{
+			"key": "token",
+			"value": ""
 		}
 	]
 }
